@@ -39,6 +39,6 @@ I specialize in designing, automating, and scaling cloud-native infrastructure o
 
 ### 📫 Connect With Me
 
-* **LinkedIn:** [://linkedin.com](www.linkedin.com/in/kirti-mahamuni-5a262875)
-* **GitHub:** [@kmahamun](https://github.com)
+* **LinkedIn:** [linkedin.com/in/kirti-mahamuni-5a262875](https://linkedin.com)
+* **GitHub:** [@kmahamun](https://github.com/kmahamun)
 * **Location:** Pune, Maharashtra, India (Open to Hybrid & Remote DevOps Roles)
